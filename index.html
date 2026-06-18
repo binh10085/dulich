@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Du Lịch Vịnh Hạ Long</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f5f7fa;
+}
+
+header{
+background:#003366;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+nav{
+background:#004c99;
+padding:15px;
+text-align:center;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:0 15px;
+font-weight:bold;
+}
+
+.hero{
+height:500px;
+background:
+linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+url("https://images.unsplash.com/photo-1528127269322-539801943592?w=1200");
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+color:white;
+text-align:center;
+}
+
+.hero h1{
+font-size:55px;
+}
+
+.hero p{
+font-size:20px;
+margin-top:10px;
+}
+
+section{
+padding:50px 10%;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:30px;
+color:#003366;
+}
+
+.cards{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+}
+
+.card{
+background:white;
+width:280px;
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 0 10px rgba(0,0,0,.1);
+}
+
+.card img{
+width:100%;
+height:180px;
+object-fit:cover;
+}
+
+.card-content{
+padding:15px;
+}
+
+.card-content h3{
+margin-bottom:10px;
+}
+
+.pricing{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:20px;
+}
+
+.price-box{
+background:white;
+padding:25px;
+width:250px;
+border-radius:10px;
+text-align:center;
+box-shadow:0 0 10px rgba(0,0,0,.1);
+}
+
+.price{
+font-size:28px;
+color:red;
+font-weight:bold;
+margin:10px 0;
+}
+
+.form{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,.1);
+max-width:700px;
+margin:auto;
+}
+
+input,select{
+width:100%;
+padding:12px;
+margin:10px 0;
+}
+
+button{
+width:100%;
+padding:14px;
+background:#003366;
+color:white;
+border:none;
+cursor:pointer;
+font-size:16px;
+}
+
+button:hover{
+background:#0059b3;
+}
+
+#result{
+margin-top:20px;
+padding:15px;
+background:#eef5ff;
+border-radius:10px;
+}
+
+footer{
+background:#003366;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h2>🌊 DU LỊCH VỊNH HẠ LONG</h2>
+</header>
+
+<nav>
+<a href="#about">Giới thiệu</a>
+<a href="#places">Địa điểm</a>
+<a href="#tour">Tour</a>
+<a href="#booking">Đặt Tour</a>
+</nav>
+
+<section class="hero">
+<h1>VỊNH HẠ LONG</h1>
+<p>Di sản Thiên nhiên Thế giới UNESCO</p>
+</section>
+
+<section id="about">
+<h2 class="section-title">Giới Thiệu</h2>
+
+<p style="text-align:center;line-height:1.8;">
+Vịnh Hạ Long thuộc tỉnh Quảng Ninh,
+là một trong những điểm du lịch nổi tiếng nhất Việt Nam.
+Nơi đây sở hữu hàng nghìn đảo đá vôi cùng cảnh quan thiên nhiên kỳ vĩ,
+thu hút hàng triệu du khách mỗi năm.
+</p>
+
+</section>
+
+<section id="places">
+
+<h2 class="section-title">
+Địa Điểm Nổi Bật
+</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800">
+<div class="card-content">
+<h3>Hang Sửng Sốt</h3>
+<p>Một trong những hang động đẹp nhất Hạ Long.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800">
+<div class="card-content">
+<h3>Đảo Ti Tốp</h3>
+<p>Bãi biển đẹp và điểm ngắm toàn cảnh vịnh.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=800">
+<div class="card-content">
+<h3>Hòn Trống Mái</h3>
+<p>Biểu tượng nổi tiếng của Vịnh Hạ Long.</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section id="tour">
+
+<h2 class="section-title">
+Bảng Giá Tour
+</h2>
+
+<div class="pricing">
+
+<div class="price-box">
+<h3>Tour 1 Ngày</h3>
+<div class="price">
+800.000đ
+</div>
+</div>
+
+<div class="price-box">
+<h3>Tour 2N1Đ</h3>
+<div class="price">
+2.500.000đ
+</div>
+</div>
+
+<div class="price-box">
+<h3>Tour 3N2Đ</h3>
+<div class="price">
+4.500.000đ
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section id="booking">
+
+<h2 class="section-title">
+Đặt Tour Du Lịch
+</h2>
+
+<div class="form">
+
+<input
+type="text"
+id="name"
+placeholder="Họ và tên">
+
+<input
+type="tel"
+id="phone"
+placeholder="Số điện thoại">
+
+<select id="tourSelect">
+<option>Tour 1 Ngày</option>
+<option>Tour 2 Ngày 1 Đêm</option>
+<option>Tour 3 Ngày 2 Đêm</option>
+</select>
+
+<button onclick="bookTour()">
+Đăng Ký Tour
+</button>
+
+<div id="result"></div>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 Ha Long Bay Tourism
+</footer>
+
+<script>
+
+function bookTour(){
+
+let name =
+document.getElementById("name").value;
+
+let phone =
+document.getElementById("phone").value;
+
+let tour =
+document.getElementById("tourSelect").value;
+
+if(name=="" || phone==""){
+alert("Vui lòng nhập đầy đủ thông tin");
+return;
+}
+
+document.getElementById("result").innerHTML=
+
+"<h3>✅ Đăng ký thành công</h3>"+
+"<p><b>Khách hàng:</b> "+name+"</p>"+
+"<p><b>Số điện thoại:</b> "+phone+"</p>"+
+"<p><b>Tour đã chọn:</b> "+tour+"</p>"+
+"<p>Nhân viên sẽ liên hệ với bạn sớm nhất.</p>";
+
+}
+
+</script>
+
+</body>
+</html>
